@@ -3,7 +3,10 @@
 
 ![](http://cdn1.raywenderlich.com/wp-content/uploads/2012/01/devprog065-500x322.jpg)
 
-* click “Devices > ALL” and then on the left, To register additional devices, click the “+” button. When you’re done, click “Submit.”
+* click “Devices > ALL” and then on the left, To register additional devices, click the “+” button. 
+
+* Enter a device name and paste the UDID into the appropriate field. The device name can be anything you want.
+When you’re done, click “Submit.”
 
 * Now that our device is registered
 
