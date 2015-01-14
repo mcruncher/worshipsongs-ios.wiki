@@ -3,7 +3,7 @@
  **Make sure you have the following ready before you even get started:**
  > 1. Your app’s name_
  > 2. Your app’s description_
- > 3. At least one app screenshot. These should be sized 320×460 (no status bar); 320×480; 640×920 (retina, no status); 640×960 (retina); or, for landscape, 480×300 (no status bar);480×320; 960×600 (retina, no status bar); or 960×640 (retina).
+ > 3. At least one app screenshot. These should be sized 320×460 (no status bar); 320×480; 640×920 (retina, no status); 640×960 (retina); or, for landscape, 480×300 (no status bar);480×320; 960×600 (retina, no status bar); or 960×640 (retina). [Click to Refer how to take screen shot](https://github.com/crunchersaspire/worshipsongs-ios/wiki/Capturing-a-Screenshot-on-an-iOS-Device)
 
 ***
 ## Preparation
